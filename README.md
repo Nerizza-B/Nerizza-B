@@ -1,4 +1,4 @@
-<img src="https://readme-typing-svg.herokuapp.com?lines=Hi+👋+I'm+Nerizza;Full+Stack+Developer;Building+Modern+Web+Apps;Vue+%7C+React+%7C+Node.js&width=500&height=45" />
+<img src="https://readme-typing-svg.herokuapp.com?lines=Hi+👋+I'm+Nerizza;Full+Stack+Developer;Building+Modern+Web+Apps;&width=500&height=45" />
 
 Focused on learning and developing modern web applications while crafting responsive, scalable, and user-friendly digital experiences. I enjoy exploring new technologies and continuously improving my development workflow.
 
